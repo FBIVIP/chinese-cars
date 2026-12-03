@@ -11,7 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Unzip source
-        run: unzip -q ChineseCars-1.1.0.zip -d src
+        run: unzip -q ChineseCars-1.1.0 (1).zip -d src
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
